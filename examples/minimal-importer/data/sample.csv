@@ -1,0 +1,6 @@
+id,title,body,pub_date,category,author_email,url,status
+1,Hello World,"<p>Welcome to the first imported article. This content came from an external CSV source.</p>",2024-01-15,tech,editor@example.com,https://example.com/articles/1,published
+2,Getting Started with Drupal,"<p>Drupal is a powerful open-source CMS used by millions of websites worldwide.</p>",2024-02-01,news,admin@example.com,https://example.com/articles/2,published
+3,Draft Article,"<p>This article is still being written and should not be visible to the public.</p>",2024-02-10,tech,editor@example.com,https://example.com/articles/3,draft
+4,Performance Tips,"<p>Optimizing your Drupal site involves caching, lazy loading, and database indexing.</p>",2024-03-05,tech,dev@example.com,https://example.com/articles/4,published
+5,Community Update,"<p>A summary of recent changes in the Drupal community and upcoming events.</p>",2024-03-20,news,admin@example.com,https://example.com/articles/5,published

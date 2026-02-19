@@ -1,0 +1,30 @@
+# Composer
+/vendor/
+composer.lock
+
+# Drupal
+/web/
+/docroot/
+*.settings.local.php
+/sites/*/files/
+/sites/*/private/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Testing
+/coverage/
+.phpunit.result.cache
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+/logs/
